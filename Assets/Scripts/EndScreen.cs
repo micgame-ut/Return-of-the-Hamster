@@ -35,7 +35,7 @@ public class EndScreen : MonoBehaviour
     [Tooltip("The scene the Menu button loads, and Next Level's fallback. The menu lives in Level 1. Must match the scene file's name and be in Build Settings.")]
     [SerializeField] private string menuSceneName = "Level_1";
     [Tooltip("Show the Continue button on the Game Over screen. Turn off for the real release.")]
-    [SerializeField] private bool allowContinue = true;
+    [SerializeField] private bool allowContinue = false;
     [Tooltip("The Continue button on the Game Over panel. Hidden when Allow Continue is off. Optional.")]
     [SerializeField] private GameObject continueButton;
 

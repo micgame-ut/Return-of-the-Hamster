@@ -2429,8 +2429,8 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1280, y: 1024}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_ScreenMatchMode: 1
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -3849,6 +3849,7 @@ GameObject:
   - component: {fileID: 42347917241284015}
   - component: {fileID: 5652834499872042042}
   - component: {fileID: 2400122297268888200}
+  - component: {fileID: 2744374049472795637}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -4016,6 +4017,21 @@ MonoBehaviour:
   streamIntensityCurve: 2
   randomStartRange: 427
   glowGrowTime: 2
+--- !u!114 &2744374049472795637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3625884448004816082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02c08d4f61732ac41af49e0f835e66e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RandomSkybox
+  bakedSkyMaterial: {fileID: 2100000, guid: 0b2677c887263ef41b2732a6b08126ab, type: 2}
+  resourceFolder: Skies
+  skyCount: 6
 --- !u!1 &4050770751426120296
 GameObject:
   m_ObjectHideFlags: 0
@@ -4622,9 +4638,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ROLL THE BALL DOWN OR UP TO CHANGE A LETTER
+  m_text: 'MOVE THE MOUSE DOWN OR UP TO CHANGE A LETTER
 
-    PRESS THE BUTTON TO LOCK
+    PRESS SPACE TO LOCK
     IT'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cd2c2b71e3339453ca530d29c9fdfccd, type: 2}
@@ -6212,8 +6228,8 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1280, y: 1024}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_ScreenMatchMode: 1
+  m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -6262,7 +6278,7 @@ MonoBehaviour:
   leaderboard: {fileID: 1176480746481592025}
   scoreHud: {fileID: 7302790402078777203}
   menuSceneName: Level_1
-  allowContinue: 1
+  allowContinue: 0
   continueButton: {fileID: 7980281775742631242}
 --- !u!114 &4527616664236023625
 MonoBehaviour:
@@ -7398,7 +7414,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GraphicsQuality
   lowQualityLevel: 0
+  mediumQualityLevel: 1
   highRaySteps: 24
+  mediumRaySteps: 12
   lowRaySteps: 8
 --- !u!114 &8631095902265734756
 MonoBehaviour:
