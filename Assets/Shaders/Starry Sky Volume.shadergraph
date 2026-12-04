@@ -109,6 +109,9 @@
       "m_Id": "b019fd2cff15476688018d46b55d8770"
     },
     {
+      "m_Id": "b27d30c1b27d30c1b27d30c1b27d3000"
+    },
+    {
       "m_Id": "117abec489544ada8d7fc265439bd9bd"
     },
     {
@@ -470,6 +473,9 @@
     },
     {
       "m_Id": "5d5c2b234a7d499584c48783d05bac8f"
+    },
+    {
+      "m_Id": "b27d30c1b27d30c1b27d30c1b27d3001"
     },
     {
       "m_Id": "c0675956fe6d40909db6d2fb3c2e2137"
@@ -1367,6 +1373,20 @@
     {
       "m_OutputSlot": {
         "m_Node": {
+          "m_Id": "b27d30c1b27d30c1b27d30c1b27d3001"
+        },
+        "m_SlotId": 0
+      },
+      "m_InputSlot": {
+        "m_Node": {
+          "m_Id": "d8c1afcfe22d4199bd0056ee3790b46e"
+        },
+        "m_SlotId": -1975362611
+      }
+    },
+    {
+      "m_OutputSlot": {
+        "m_Node": {
           "m_Id": "c0675956fe6d40909db6d2fb3c2e2137"
         },
         "m_SlotId": 0
@@ -1965,6 +1985,9 @@
     },
     {
       "m_Id": "b019fd2cff15476688018d46b55d8770"
+    },
+    {
+      "m_Id": "b27d30c1b27d30c1b27d30c1b27d3000"
     },
     {
       "m_Id": "117abec489544ada8d7fc265439bd9bd"
@@ -6586,6 +6609,9 @@
     },
     {
       "m_Id": "1639160b70124aada3f06cb988d8e320"
+    },
+    {
+      "m_Id": "b27d30c1b27d30c1b27d30c1b27d3003"
     },
     {
       "m_Id": "54d67282007d41f584db1fdcbfc101b4"
@@ -12416,6 +12442,118 @@
   "m_ShaderOutputName": "Out",
   "m_StageCapability": 3,
   "m_Value": 0.0,
+  "m_DefaultValue": 0.0,
+  "m_Labels": [],
+  "m_LiteralMode": false
+}
+
+{
+  "m_SGVersion": 1,
+  "m_Type": "UnityEditor.ShaderGraph.Internal.Vector1ShaderProperty",
+  "m_ObjectId": "b27d30c1b27d30c1b27d30c1b27d3000",
+  "m_Guid": {
+    "m_GuidSerialized": "bd134d21-ca15-41f5-bfd5-16b0d206df87"
+  },
+  "promotedFromAssetID": "",
+  "promotedFromCategoryName": "",
+  "promotedOrdering": -1,
+  "m_Name": "Star Cloud Cover",
+  "m_DefaultRefNameVersion": 1,
+  "m_RefNameGeneratedByDisplayName": "Star Cloud Cover",
+  "m_DefaultReferenceName": "_Star_Cloud_Cover",
+  "m_OverrideReferenceName": "",
+  "m_GeneratePropertyBlock": true,
+  "m_UseCustomSlotLabel": false,
+  "m_CustomSlotLabel": "",
+  "m_DismissedVersion": 0,
+  "m_Precision": 0,
+  "overrideHLSLDeclaration": false,
+  "hlslDeclarationOverride": 0,
+  "m_Hidden": false,
+  "m_PerRendererData": false,
+  "m_customAttributes": [],
+  "m_Value": 0.3,
+  "m_FloatType": 0,
+  "m_LiteralFloatMode": false,
+  "m_RangeValues": {
+    "x": 0.0,
+    "y": 1.0
+  },
+  "m_SliderType": 0,
+  "m_SliderPower": 3.0,
+  "m_EnumType": 0,
+  "m_CSharpEnumString": "",
+  "m_EnumNames": [
+    "Default"
+  ],
+  "m_EnumValues": [
+    0
+  ]
+}
+
+{
+  "m_SGVersion": 0,
+  "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
+  "m_ObjectId": "b27d30c1b27d30c1b27d30c1b27d3001",
+  "m_Group": {
+    "m_Id": "b59d99d244844ff4b00158b2e474278d"
+  },
+  "m_Name": "Property",
+  "m_DrawState": {
+    "m_Expanded": true,
+    "m_Position": {
+      "serializedVersion": "2",
+      "x": -800.0,
+      "y": 1040.0,
+      "width": 157.9998779296875,
+      "height": 34.0001220703125
+    }
+  },
+  "m_Slots": [
+    {
+      "m_Id": "b27d30c1b27d30c1b27d30c1b27d3002"
+    }
+  ],
+  "synonyms": [],
+  "m_Precision": 0,
+  "m_PreviewExpanded": true,
+  "m_DismissedVersion": 0,
+  "m_PreviewMode": 0,
+  "m_CustomColors": {
+    "m_SerializableColors": []
+  },
+  "m_Property": {
+    "m_Id": "b27d30c1b27d30c1b27d30c1b27d3000"
+  }
+}
+
+{
+  "m_SGVersion": 0,
+  "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+  "m_ObjectId": "b27d30c1b27d30c1b27d30c1b27d3002",
+  "m_Id": 0,
+  "m_DisplayName": "Star Cloud Cover",
+  "m_SlotType": 1,
+  "m_Hidden": false,
+  "m_ShaderOutputName": "Out",
+  "m_StageCapability": 3,
+  "m_Value": 0.0,
+  "m_DefaultValue": 0.0,
+  "m_Labels": [],
+  "m_LiteralMode": false
+}
+
+{
+  "m_SGVersion": 0,
+  "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+  "m_ObjectId": "b27d30c1b27d30c1b27d30c1b27d3003",
+  "m_Id": -1975362611,
+  "m_DisplayName": "Star Cloud Cover",
+  "m_SlotType": 0,
+  "m_Hidden": false,
+  "m_ShaderOutputName": "_Star_Cloud_Cover",
+  "m_StageCapability": 3,
+  "m_Value": 0.3,
   "m_DefaultValue": 0.0,
   "m_Labels": [],
   "m_LiteralMode": false

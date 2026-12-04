@@ -18,7 +18,9 @@ It lives outside `Assets/` so Unity does not import these files.
 | CameraShake.cs | [CameraShake.md](CameraShake.md) | Done |
 | CloseCallZone.cs | [CloseCallZone.md](CloseCallZone.md) | Done |
 | Editor/CloudNoiseBaker.cs | [CloudNoiseBaker.md](CloudNoiseBaker.md) | Done |
+| Editor/SkyBaker.cs | [SkyBaker.md](SkyBaker.md) | Written from the code; the bake was verified against the live shader in the Editor, not yet seen in a build |
 | DangerWarning.cs | [DangerWarning.md](DangerWarning.md) | Done |
+| DiagnosticsOverlay.cs | [DiagnosticsOverlay.md](DiagnosticsOverlay.md) | Written from the code, untested in Play mode (the F-key toggles and F4 untested) |
 | EffectPool.cs | [EffectPool.md](EffectPool.md) | Done |
 | EndScreen.cs | [EndScreen.md](EndScreen.md) | Done |
 | ExhaustFlame.cs | [ExhaustFlame.md](ExhaustFlame.md) | Done |
@@ -73,6 +75,7 @@ It lives outside `Assets/` so Unity does not import these files.
 | Score.cs | [Score.md](Score.md) | Done |
 | ScorePopups.cs | [ScorePopups.md](ScorePopups.md) | Done |
 | SkyboxSpeedController.cs | [SkyboxSpeedController.md](SkyboxSpeedController.md) | Done |
+| RandomSkybox.cs | [RandomSkybox.md](RandomSkybox.md) | Written from the code; logic tested in the Editor, not yet in a build |
 | SpawnableTemplate.cs | [SpawnableTemplate.md](SpawnableTemplate.md) | Done |
 | StarfieldStreamer.cs | [StarfieldStreamer.md](StarfieldStreamer.md) | Done |
 | TuningOverlay.cs | [TuningOverlay.md](TuningOverlay.md) | Done |
@@ -98,6 +101,7 @@ It lives outside `Assets/` so Unity does not import these files.
 | Rainbow Overlay.shadergraph | [RainbowOverlay.md](RainbowOverlay.md) | Done |
 | Ring Glow.shadergraph | [RingGlow.md](RingGlow.md) | Done |
 | Starry Sky.shadergraph | [StarrySky.md](StarrySky.md) | Done |
+| Starry Sky Baked.shadergraph | [StarrySkyBaked.md](StarrySkyBaked.md) | Written from the saved graph; built by script, please open it in Unity to check |
 | Starry Sky Volume.shadergraph | [StarrySkyVolume.md](StarrySkyVolume.md) | Done |
 | Triplanar Noise.shadersubgraph | [TriplanarNoise.md](TriplanarNoise.md) | Done |
 | Tube Streams.shadersubgraph | [TubeStreams.md](TubeStreams.md) | Done |

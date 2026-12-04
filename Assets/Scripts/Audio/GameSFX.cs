@@ -151,6 +151,10 @@ public class GameSFX : MonoBehaviour
     [SerializeField, Range(0f, 1f)] private float lowLifeVolume = 0.6f;
     [Tooltip("Seconds the loop takes to fade in or out, so it doesn't start or stop with a click. 0 = instant.")]
     [SerializeField, Min(0f)] private float lowLifeFadeTime = 0.5f;
+    [Tooltip("The loudness the loop settles down to after playing for a while, as a fraction of Low Life Volume. 0.2 = 20%, 1 = never gets quieter.")]
+    [SerializeField, Range(0f, 1f)] private float lowLifeQuietLevel = 0.2f;
+    [Tooltip("Seconds of play the loop takes to sink from full to the quiet level. 0 = quiet straight away.")]
+    [SerializeField, Min(0f)] private float lowLifeQuietTime = 6f;
 
     private static GameSFX instance;
     private MusicSpeedDriver musicSpeed;
@@ -158,6 +162,7 @@ public class GameSFX : MonoBehaviour
     private float nextLineTime; // the time from which the next line may start; unscaled, so it still counts after game over
     private AudioSource lowLifeSource; // the looping source, made once in Awake
     private float lowLifeLevel;        // how far the loop has faded in: 0 = silent, 1 = full
+    private float lowLifePlayed;       // seconds the loop has played on this last life; sets how far it has sunk toward the quiet level
 
     // This level's objects. Bind finds them again each time a level loads.
     private GameManager gameManager;
@@ -209,8 +214,16 @@ public class GameSFX : MonoBehaviour
         if (lowLifeLevel > 0f && !lowLifeSource.isPlaying) lowLifeSource.Play();
         else if (lowLifeLevel <= 0f && lowLifeSource.isPlaying) lowLifeSource.Stop();
 
+        // Loud when the last life begins, then slowly quieter. A pause or a warp doesn't restart it; getting off the last life does,
+        // but only once the loop is silent, so it never jumps back up while fading out.
+        if (wanted) lowLifePlayed += Time.unscaledDeltaTime;
+        else if (lowLifeLevel <= 0f && (health == null || health.CurrentLives != 1)) lowLifePlayed = 0f;
+
+        float sunk = lowLifeQuietTime > 0f ? lowLifePlayed / lowLifeQuietTime : 1f;
+        float quieting = Mathf.Lerp(1f, lowLifeQuietLevel, sunk);
+
         float master = SFXManager.Instance != null ? SFXManager.Instance.MasterVolume : 1f;
-        lowLifeSource.volume = lowLifeLevel * lowLifeVolume * master;
+        lowLifeSource.volume = lowLifeLevel * quieting * lowLifeVolume * master;
     }
 
     private void OnEnable()

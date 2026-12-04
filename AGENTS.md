@@ -49,6 +49,15 @@ goal and sections 2, 3, 6 and 7. Delete the block to turn the checks back on.
   file to the scratchpad before saving, reads the saved scene back to check it, and the user checks the result in
   Play mode.
 
+**Release mode (on): final documentation and PC build.** This block overrides sections 1 to 8 for
+the final handoff. Delete the block to turn the rules back on.
+
+- The agent may edit scripts, docs and project settings directly, including full scripts,
+  without per-snippet approval, comment approval or understanding checks.
+- The agent still never commits, pushes or branches unless asked (section 10), and still
+  never hand-edits scenes, prefabs, `.meta` files or `PlayerInput.cs` (section 9).
+- The agent tells the user what changed after each step, and the user tests in Play mode.
+
 ---
 
 ## 1. Read and verify before changing anything

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The scene's current skybox shader: a **volumetric nebula** the camera flies through, with a **star field**
+The live skybox shader (the game now shows baked copies of it through [Starry Sky Baked](StarrySkyBaked.md), and this graph is the source for [SkyBaker](SkyBaker.md)): a **volumetric nebula** the camera flies through, with a **star field**
 behind it, and **tube streams** (with glow and sparkles) that fade in during overdrive.
 
 ## Where it lives
@@ -19,7 +19,7 @@ behind it, and **tube streams** (with glow and sparkles) that fade in during ove
 | Section | Feeds | Details |
 | --- | --- | --- |
 | Sky | Nebula Volume; Stream Center also Tube Streams | Space Color, Stream Center |
-| Clouds: Shape / Volume / Dust / Main Palette / Second Palette, Core Glow, Stars | Nebula Volume | See [NebulaVolume.md](NebulaVolume.md) |
+| Clouds: Shape / Volume / Dust / Main Palette / Second Palette, Core Glow, Stars | Nebula Volume | See [NebulaVolume.md](NebulaVolume.md). Stars includes **Star Cloud Cover** (`_Star_Cloud_Cover`, default 0.3) |
 | Streams: Shared | Tube Streams | Center Fade, Head Softness, Dash Scatter, Slot Offset |
 | Streams: Color | Tube Streams | Stream Color 1–4, Color Scale, Hue Spread, Hue Offset, Hue Drift |
 | Streams: Glow | Tube Streams | Wide Scale, Wide Coverage, Wide Softness, Wide Opacity, Glow Depth, Highlight Confinement |

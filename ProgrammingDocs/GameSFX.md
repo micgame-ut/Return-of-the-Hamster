@@ -83,6 +83,8 @@ A **`DialogueSlot`** is a normal slot (clips, volume, pitch range) plus **Chance
 | `lowLifeClip` | none | The sound that loops while the player has one life left. Empty = no loop |
 | `lowLifeVolume` | 0.6 (0 to 1) | How loud the loop is. It is multiplied by `SFXManager`'s master volume |
 | `lowLifeFadeTime` | 0.5 | Seconds the loop takes to fade in or out. 0 = instant |
+| `lowLifeQuietLevel` | 0.2 (0 to 1) | The loudness the loop settles down to, as a fraction of `lowLifeVolume`. 1 = never gets quieter |
+| `lowLifeQuietTime` | 6 | Seconds of play the loop takes to sink from full to the quiet level. 0 = quiet straight away |
 
 ## How it works
 
@@ -153,7 +155,18 @@ loop, not play on awake, and 2D. It is a component on the `AudioManager`, so it 
 over and win stop it), and no warp is running (`PlayerWarp.IsWarping`, so the grace after a warp still counts as playing). It then moves a
 fade level `lowLifeLevel` toward 1 (wanted) or 0 (not) with `Mathf.MoveTowards`, by `unscaledDeltaTime ÷ lowLifeFadeTime` a frame. Unscaled
 time means the fade still finishes while the game is frozen. The source plays while the level is above 0 and stops at 0, and its volume is
-`lowLifeLevel × lowLifeVolume × SFXManager.MasterVolume`. A fade time of 0 gives a step of 1, so it jumps straight to the target.
+`lowLifeLevel × quieting × lowLifeVolume × SFXManager.MasterVolume`. A fade time of 0 gives a step of 1, so it jumps straight to the target.
+
+**Getting quieter.** The loop starts loud and then sinks, so it warns without drowning the game. `lowLifePlayed` adds up the seconds the
+loop has been wanted, and `quieting` goes from 1 to `lowLifeQuietLevel` over `lowLifeQuietTime` (`Mathf.Lerp`, which stops at the end value).
+A pause or a warp doesn't restart it. It goes back to 0 only when the player is off their last life **and** the loop has faded to silence,
+so the volume never jumps back up in the middle of a fade-out.
+
+| Seconds on the last life (defaults) | `quieting` | Volume before the master volume |
+| --- | --- | --- |
+| 0 | 1.0 | 0.60 |
+| 3 | 0.6 | 0.36 |
+| 6 or more | 0.2 | 0.12 |
 
 Example: fade time 0.5 at 60 fps. The step is 1/60 ÷ 0.5 ≈ 0.033 a frame, so the fade takes 30 frames.
 

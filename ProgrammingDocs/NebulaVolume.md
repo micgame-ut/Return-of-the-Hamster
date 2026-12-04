@@ -36,6 +36,7 @@ Everything Nebula Clouds has (Sky, Clouds: Shape, Dust, both palettes, Core Glow
 | | Star Spikes | 0.6 | 4-point spikes on the bright stars (0 = none) |
 | | Galaxy Amount | 0.08 | Share of faint objects drawn as small warm galaxies |
 | | Star Blink Speed | 0.1 | Life cycles per second: stars fade in and out and reappear elsewhere (0 = fixed) |
+| | Star Cloud Cover | 0.3 | How much the clouds hide the stars (0 to 1). 1 = fully, as before. 0 = stars ignore the clouds. The cloud result is noisy per pixel and scrolls faster with player speed, so at 1 it makes the stars shimmer as you speed up |
 
 **Output:** `Color`.
 
@@ -100,7 +101,9 @@ The same as Nebula Clouds (`cloudMask`, `cloudColor`, `altColor`, `tintMask`, `p
 
 ### 4. Stars: Custom Function `StarField`
 
-Drawn behind the clouds and hidden by them (× (1 − cloud cover)).
+Drawn behind the clouds and hidden by them: × (1 − `starCover`), where **`starCover`** (group `starCover`) is the
+cloud cover × **Star Cloud Cover**. At 1 the stars are hidden exactly as the clouds hide them. At 0 they ignore
+the clouds, which stops them shimmering as the noisy cloud result scrolls over them with the player's speed.
 
 - **Cube-face grid:** the view direction is projected onto the face of a cube around the camera that it
   points at, and that face is split into flat cells. Each star sits inside its cell with a margin wider than
