@@ -81,3 +81,7 @@ crashlytics-build.properties
 
 # Playtest tuning file written by TuningOverlay (per machine)
 /MovementTuning.json
+
+# macOS folder files and the solution files Unity regenerates
+.DS_Store
+*.slnx
