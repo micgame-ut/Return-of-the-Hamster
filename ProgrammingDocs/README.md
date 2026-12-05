@@ -80,6 +80,16 @@ It lives outside `Assets/` so Unity does not import these files.
 | StarfieldStreamer.cs | [StarfieldStreamer.md](StarfieldStreamer.md) | Done |
 | TuningOverlay.cs | [TuningOverlay.md](TuningOverlay.md) | Done |
 | TwinCopy.cs | [TwinCopy.md](TwinCopy.md) | Done |
+| CreditsPanel.cs | [CreditsPanel.md](CreditsPanel.md) | Written from the code |
+| MainMenu.cs | [MainMenu.md](MainMenu.md) | Written from the code |
+| PlanetMovement.cs | [PlanetMovement.md](PlanetMovement.md) | Written from the code |
+| ScoreBreakdown.cs | [ScoreBreakdown.md](ScoreBreakdown.md) | Written from the code |
+| TitleFaceFlash.cs | [TitleFaceFlash.md](TitleFaceFlash.md) | Written from the code |
+| Audio/LevelMusicStarter.cs | [LevelMusicStarter.md](LevelMusicStarter.md) | Written from the code |
+| Audio/MusicManager.cs | [MusicManager.md](MusicManager.md) | Written from the code |
+| Audio/MusicRelay.cs | [MusicRelay.md](MusicRelay.md) | Written from the code |
+| Audio/MusicSpeedDriver.cs | [MusicSpeedDriver.md](MusicSpeedDriver.md) | Written from the code |
+| Audio/SFXManager.cs | [SFXManager.md](SFXManager.md) | Written from the code |
 
 ## Shaders
 
